@@ -1,0 +1,7 @@
+title: A Little Place
+exclude: [README.md]
+
+# CUSTOM DOMAIN PLACEHOLDER
+# When you have a domain, add a file called CNAME next to this one, holding only the domain, for example:
+#   www.example.com
+# A CNAME file can't hold comments, so the note lives here. The other steps are in README.md.
